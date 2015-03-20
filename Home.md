@@ -7,6 +7,6 @@
 
 # How this has been built?
 * Integrating following set of tools to build a command line interface.
-* * soapui api
-* * curl
-* * xmlstarlet
+  1. soapui api
+  2. curl
+  3. xmlstarlet
