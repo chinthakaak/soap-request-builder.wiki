@@ -1,3 +1,5 @@
+As the name suggests, this tool automatically generate soap requests for given set of soap webservice endpoints. At the first glance of it, you will think that this is not a new concept.
+
 # What this is NOT?
 * This is not a replacement for soapui.
 * This is not a replacement for CXF.
