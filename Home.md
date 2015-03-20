@@ -1,0 +1,12 @@
+# What this is NOT?
+* This is not a replacement for soapui.
+* This is not a replacement for CXF.
+
+# What this is?
+* A fancy command line tool for Linux fans for testing soap webservices from command line as easy as 'ls -la'
+
+# How this has been built?
+* Integrating following set of tools to build a command line interface.
+* * soapui api
+* * curl
+* * xmlstarlet
