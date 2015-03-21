@@ -1,1 +1,1 @@
-Getting startd
+Getting started
